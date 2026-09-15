@@ -4,7 +4,7 @@
 `GET /recommendation/{user_id}`
 
 **Параметры пути**:
-`user_id (UUID)` — идентификатор пользователя банка.
+`user_id` (UUID) — идентификатор пользователя банка.
 
 **Пример запроса**:
 `GET /recommendation/cd515076-5d8a-44be-930e-8d4fcb79f42d`
@@ -33,11 +33,11 @@
 
 **Формат ответа**:
 
-**Content-Type**: `application/json`
+`Content-Type: application/json`
 
-**user_id** — UUID пользователя.
+`user_id` — UUID пользователя.
 
-**recommendations** — массив объектов RecommendationDto (поля: name, id, text).
+`recommendations` — массив объектов `RecommendationDto` (поля: `name`, `id`, `text`).
 
 **Тестовые пользователи для проверки**:
 
