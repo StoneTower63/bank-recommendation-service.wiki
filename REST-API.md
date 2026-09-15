@@ -10,7 +10,8 @@
 `GET /recommendation/cd515076-5d8a-44be-930e-8d4fcb79f42d`
 
 **Успешный ответ** (200 OK):
-```{
+```json
+{
   "user_id": "cd515076-5d8a-44be-930e-8d4fcb79f42d",
   "recommendations": [
     {
@@ -23,7 +24,8 @@
 
 
 **Если рекомендаций нет** (тоже 200 OK):
-```{
+```json
+{
   "user_id": "cd515076-5d8a-44be-930e-8d4fcb79f42d",
   "recommendations": []
 }```
