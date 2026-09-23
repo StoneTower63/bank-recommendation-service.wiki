@@ -47,3 +47,35 @@
 
 `1f9b149c-6577-448a-bc94-16bea229b71a` — подходит под **Простой кредит**.
 
+---
+
+## Эндпоинт: создание динамического правила
+
+**Запрос**:
+`POST /rule`
+
+**Тело запроса** (JSON):
+```json
+{
+    "product_name": "Простой кредит",
+    "product_id": "ab138afb-f3ba-4a93-b74f-0fcee86d447f",
+    "product_text": "Текст рекомендации",
+    "rule": [
+        {
+            "query": "USER_OF",
+            "arguments": ["CREDIT"],
+            "negate": true
+        },
+        {
+            "query": "TRANSACTION_SUM_COMPARE_DEPOSIT_WITHDRAW",
+            "arguments": ["DEBIT", ">"],
+            "negate": false
+        },
+        {
+            "query": "TRANSACTION_SUM_COMPARE",
+            "arguments": ["DEBIT", "DEPOSIT", ">", "100000"],
+            "negate": false
+        }
+    ]
+}
+
